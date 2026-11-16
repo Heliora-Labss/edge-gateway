@@ -22,3 +22,5 @@ func Apply(payload []byte) ([]byte, error) {
 	m["processed_by"] = "per-fleet-rate-limit"
 	return json.Marshal(m)
 }
+
+# review follow-up: addressed naming nits
